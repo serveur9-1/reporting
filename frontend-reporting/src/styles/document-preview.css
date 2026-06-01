@@ -1,0 +1,287 @@
+/* Styles pour la prévisualisation des modèles de rapport */
+/* Imite l'apparence d'un document Microsoft Word */
+
+.document-preview {
+  /* Simulation de page A4 */
+  max-width: 21cm;
+  min-height: 29.7cm;
+  margin: 0 auto;
+  background: white;
+  padding: 2.5cm 2cm;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Calibri', 'Arial', sans-serif;
+  font-size: 11pt;
+  line-height: 1.5;
+  color: #000000;
+}
+
+/* Titres */
+.document-preview h1 {
+  font-size: 24pt;
+  font-weight: bold;
+  color: #1f497d;
+  margin-top: 0;
+  margin-bottom: 12pt;
+  line-height: 1.2;
+}
+
+.document-preview h2 {
+  font-size: 18pt;
+  font-weight: bold;
+  color: #1f497d;
+  margin-top: 10pt;
+  margin-bottom: 8pt;
+  line-height: 1.2;
+}
+
+.document-preview h3 {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #1f497d;
+  margin-top: 8pt;
+  margin-bottom: 6pt;
+  line-height: 1.2;
+}
+
+/* Paragraphes */
+.document-preview p {
+  margin-top: 0;
+  margin-bottom: 8pt;
+  text-align: justify;
+}
+
+.document-preview p.subtitle {
+  font-size: 12pt;
+  font-style: italic;
+  color: #595959;
+  margin-bottom: 12pt;
+}
+
+/* Listes */
+.document-preview ul,
+.document-preview ol {
+  margin-left: 0;
+  padding-left: 1.5em;
+  margin-bottom: 8pt;
+}
+
+.document-preview li {
+  margin-bottom: 4pt;
+}
+
+/* Tableaux - style Word */
+.document-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 12pt;
+  border: 1px solid #8eaadb;
+}
+
+.document-preview table th {
+  background-color: #4472c4;
+  color: white;
+  font-weight: bold;
+  padding: 8px;
+  border: 1px solid #8eaadb;
+  text-align: left;
+}
+
+.document-preview table td {
+  padding: 6px 8px;
+  border: 1px solid #8eaadb;
+}
+
+.document-preview table tr:nth-child(even) {
+  background-color: #d9e2f3;
+}
+
+.document-preview table tr:hover {
+  background-color: #cfd5ea;
+}
+
+/* Citations */
+.document-preview blockquote {
+  border-left: 4px solid #4472c4;
+  padding-left: 16px;
+  margin-left: 0;
+  margin-right: 0;
+  font-style: italic;
+  color: #595959;
+  background-color: #f2f2f2;
+  padding: 8px 16px;
+}
+
+/* Texte en gras et italique */
+.document-preview strong {
+  font-weight: bold;
+}
+
+.document-preview em {
+  font-style: italic;
+}
+
+.document-preview u {
+  text-decoration: underline;
+}
+
+/* Images */
+.document-preview img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 12pt auto;
+  border: 1px solid #e0e0e0;
+}
+
+/* Placeholders stylisés */
+.document-preview .placeholder-preview {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 10pt;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+/* Placeholders de table dynamique */
+.document-preview .table-placeholder-preview {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border: 2px dashed #f5576c;
+  border-radius: 6px;
+  padding: 12px;
+  margin: 16px 0;
+  text-align: center;
+}
+
+.document-preview .table-badge {
+  background: white;
+  color: #f5576c;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 11pt;
+  font-weight: 700;
+  display: inline-block;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Colonnes de table */
+.document-preview .column-placeholder-preview {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: #d63384;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 9pt;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+  display: inline-block;
+  vertical-align: baseline;
+  border: 1px solid #ffc0cb;
+}
+
+/* Séparateurs */
+.document-preview hr {
+  border: none;
+  border-top: 1px solid #4472c4;
+  margin: 16pt 0;
+}
+
+/* Code inline (si présent) */
+.document-preview code {
+  background-color: #f4f4f4;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 10pt;
+  border: 1px solid #e0e0e0;
+}
+
+/* Pré-formaté */
+.document-preview pre {
+  background-color: #f8f8f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 12px;
+  overflow-x: auto;
+  font-family: 'Consolas', 'Monaco', monospace;
+  font-size: 10pt;
+  line-height: 1.4;
+}
+
+/* En-têtes et pieds de page simulés */
+.document-preview::before {
+  content: '';
+  display: block;
+  height: 1.5cm;
+  margin: -2.5cm -2cm 1cm;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Liens */
+.document-preview a {
+  color: #0563c1;
+  text-decoration: underline;
+}
+
+.document-preview a:hover {
+  color: #004080;
+}
+
+/* Alignements */
+.document-preview .text-left {
+  text-align: left;
+}
+
+.document-preview .text-center {
+  text-align: center;
+}
+
+.document-preview .text-right {
+  text-align: right;
+}
+
+.document-preview .text-justify {
+  text-align: justify;
+}
+
+/* Numéros de page simulés */
+.document-preview::after {
+  content: 'Page 1';
+  display: block;
+  text-align: center;
+  margin: 1cm -2cm -2.5cm;
+  padding-top: 0.5cm;
+  border-top: 1px solid #e0e0e0;
+  font-size: 9pt;
+  color: #666;
+}
+
+/* Responsive - échelle réduite sur petits écrans */
+@media (max-width: 768px) {
+  .document-preview {
+    transform: scale(0.7);
+    transform-origin: top center;
+    margin-bottom: -30%;
+  }
+}
+
+/* Animation pour les placeholders */
+@keyframes pulse-placeholder {
+  0%, 100% {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.4);
+  }
+}
+
+.document-preview .placeholder-preview {
+  animation: pulse-placeholder 2s ease-in-out infinite;
+}

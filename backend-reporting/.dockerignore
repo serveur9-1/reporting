@@ -1,0 +1,10 @@
+target/
+*.log
+.idea
+*.iml
+.vscode
+.git
+.gitignore
+*.md
+.DS_Store
+uploads/

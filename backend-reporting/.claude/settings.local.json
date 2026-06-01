@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m json.tool)",
+      "Bash(ADMIN_TOKEN=\"eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbkBiYWNpLmNpIiwiaWF0IjoxNzcyNTE5MzYyLCJleHAiOjE3NzI2MDU3NjJ9.gB71K3POcqhVgSGy_YjZfjdSX9g4K8c8TH0rUm0Lb_yxGG0Yw7UeMM_4_s2r2ea1\")",
+      "Bash(__NEW_LINE_1a9ef828b98358fa__ curl -v -X POST http://localhost:8082/security/users -H \"Authorization: Bearer $ADMIN_TOKEN\" -H \"Content-Type: application/json\" -d '{\"\"email\"\":\"\"newtest5@baci.ci\"\",\"\"name\"\":\"\"Test User5\"\",\"\"roleId\"\":\"\"user\"\",\"\"isActive\"\":true,\"\"password\"\":\"\"Test1234!\"\"}')",
+      "Read(//c/Users/HP/OneDrive/Bureau/GDS PROJET/CADRAGE BACI/CODE/frontend/frontend-reporting/**)",
+      "Read(//c/Users/HP/OneDrive/Bureau/GDS PROJET/CADRAGE BACI/Document d'import/RE_ Cadrage - Automatisation du Reporting des Relations financières extérieures/**)",
+      "Bash(docker exec reporting-db psql -U postgres -d reporting_db -c \"\\\\d file_type_configs\")",
+      "Bash(docker exec reporting-db psql -U postgres -d reporting_db -c \"SELECT name, code FROM file_type_configs ORDER BY name;\")",
+      "Bash(docker exec reporting-db psql -U postgres -d reporting_db -c \"SELECT DISTINCT file_type FROM imports WHERE status=''completed'';\")",
+      "Bash(docker exec reporting-db psql -U postgres -d reporting_db -c \":*)",
+      "Bash(python3 -c \":*)",
+      "Bash(pip install openpyxl -q)",
+      "Bash(python -m pip install openpyxl -q)",
+      "Bash(python -c \"import openpyxl; print\\(''OK'', openpyxl.__version__\\)\")",
+      "Bash(python:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\HP\\OneDrive\\Bureau\\GDS PROJET\\CADRAGE BACI\\CODE\\frontend\\frontend-reporting\\src\\app\\components\\pages"
+    ]
+  }
+}
